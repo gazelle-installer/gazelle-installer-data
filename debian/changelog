@@ -1,3 +1,10 @@
+gazelle-installer-data (26.07) mx; urgency=medium
+
+  * install live-to-installed under /usr/bin instead of /usr/sbin
+  * update default LiveToInstalledScript path in installer.conf
+
+ -- Adrian <adrian@mxlinux.org>  Wed, 17 Dec 2025 16:29:56 -0500
+
 gazelle-installer-data (24.10) mx; urgency=medium
 
   * add new customizable areas (for gazelle-installer 24.10.01)
@@ -12,25 +19,25 @@ gazelle-installer-data (21.01) mx; urgency=medium
 
 gazelle-installer-data (19.11) mx; urgency=medium
 
-  * generic logo and backgrounds 
+  * generic logo and backgrounds
 
  -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 30 Nov 2019 15:06:00 -0500
 
 gazelle-installer-data (19.7) mx; urgency=medium
 
-  * add social media links 
+  * add social media links
 
  -- Dolphin Oracle <dolphinoracle@gmail.com>  Sun, 14 Jul 2019 13:20:29 -0400
 
 gazelle-installer-data (19.5.01) mx; urgency=medium
 
-  * syncd services lists 
+  * syncd services lists
 
  -- Dolphin Oracle <dolphinoracle@gmail.com>  Tue, 28 May 2019 20:29:22 -0500
 
 gazelle-installer-data (19.2.01) mx; urgency=medium
 
-  * added plymouth to services.list 
+  * added plymouth to services.list
 
  -- Dolphin Oracle <dolphinoracle@gmail.com>  Fri, 22 Feb 2019 22:20:53 -0500
 
@@ -48,7 +55,7 @@ gazelle-installer-data (18.10) mx; urgency=medium
 
 gazelle-installer-data (18.5.1) mx; urgency=medium
 
-  * moved rc.local.install and live-to-installed to data package 
+  * moved rc.local.install and live-to-installed to data package
 
  -- dolphinoracle <dolphin@mx>  Tue, 01 May 2018 20:38:43 -0400
 
