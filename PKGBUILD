@@ -1,5 +1,5 @@
 pkgname=gazelle-installer-data
-pkgver=24.10.1
+pkgver=26.07
 pkgrel=1
 pkgdesc="Branding and installer.conf data for gazelle-installer"
 arch=('any')
