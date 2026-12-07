@@ -61,6 +61,8 @@ main() {
     rm_file_skel  "Desktop/Installer"
 
     rm_file       etc/udev/rules.d/90-fstab-automount.rules
+    # Ventoy (boot stick) adds rules that hide its partition in the live system
+    rm_file       etc/udev/rules.d/11-ventoy-auto.rules etc/udev/rules.d/90-ventoy-auto.rules
     rm_file       etc/*.bak 
     rm_file       etc/*-
     rm_file       lib/udev/rules.d/92-console-font.rules
