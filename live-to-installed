@@ -84,6 +84,11 @@ main() {
 
     #idir_chroot   dpkg --purge $PURGE_PACKAGES
 
+ # dkms: the installed system's own signing key, the prebuilt dkms modules re-signed with it
+    if [ -x /usr/sbin/mx-dkms-newkey ]; then
+        $PRETEND /usr/sbin/mx-dkms-newkey --yes --root "$IDIR" || echo "$ME: mx-dkms-newkey failed, dkms key unchanged" >&2
+    fi
+
     clear_dir     run tmp var/tmp
     rm_dir        var/log/live
     clear_files   var/log
